@@ -137,6 +137,6 @@ jobs:
       # "the Go language version used to build golangci-lint is lower than the
       # targeted Go version". Pinned to a minor series rather than `latest` so a
       # new linter release cannot turn CI red without a commit here.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.13
